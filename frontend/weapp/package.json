@@ -65,7 +65,7 @@
     "rimraf": "^6.0.1",
     "sass": "^1.108.2",
     "sass-loader": "^17.1.1",
-    "sax": "^1.4.1",
+    "sax": "^2.0.0",
     "source-map-loader": "^5.0.0",
     "tailwindcss": "^4.3.5",
     "terser": "^5.39.0",
